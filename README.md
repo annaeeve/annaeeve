@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hyeyeon Lee
 
-<!--
-**annaeeve/annaeeve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Content Creator · Visual Creator**
 
-Here are some ideas to get you started:
+Designer who understands ‘Sense’ and ‘Person’. I create visual concepts, AI-assisted imagery, and content for entertainment, fashion, and brands — from concept planning and visual direction to graphics and artist marketing assets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Portfolio: https://linktohye.myportfolio.com
+- Instagram (AI works): @isi.mag
+- Based in Seongnam, South Korea
+- Contact: joliju999@gmail.com
+
+## What I do
+- Visual & concept planning for artists and brands
+- AI image/video content creation and art direction
+- Magazine-style editorial visuals
+- Goods & graphic design
+- Artist marketing content
+
+## Tools
+AI image & video tools · Photoshop · Illustrator · Figma · After Effects · Premiere Pro
+
+## Currently
+Preparing to graduate and looking for junior roles in AI contents, visual planning, and design — especially in entertainment and design houses.
